@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Xaniar Naghavian — Frontend Developer" src="assets/banner-light.svg" width="100%">
+  <img alt="Xaniar Naghavian — Web Developer" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
