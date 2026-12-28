@@ -17,7 +17,7 @@ I build web products end to end, from the idea to the interface, with a backgrou
 | --- | --- | --- | --- |
 | **Karno**<br>[Frontend](https://github.com/xaniar8996/Karno-Frontend) · [Backend](https://github.com/xaniar8996/Karno-Backend) | Persian (RTL) resume builder with OTP verification, templates and an admin panel | Next.js, TypeScript, Express, MongoDB | Complete, still improving |
 | [**SecureSho**](https://github.com/xaniar8996/SecureSho) | Strong password generator, frontend only | TypeScript | Finished |
-| **SoloDesk** | My current main project | — | In development |
+| **SoloDesk** | My current main project | Next.js, TypeScript, Express, MongoDB | In development |
 
 ## Toolbox
 
